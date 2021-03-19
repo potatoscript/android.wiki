@@ -1,4 +1,5 @@
 # Android Java Tutorial List:
-- [[1. Page Changing | Page Changing]]
-- [[2. Color Picker |Color Picker]]
-
+| No | Title    | Remark  |
+| ---:|-------------| -----|
+| 1  | [Color Picker](https://github.com/potatoscript/android/wiki/Color-Picker) | Select Color from color palette onTouch |
+| 2  | [Page Changing](https://github.com/potatoscript/android/wiki/Page-Changing)| Open new page from the other page |
