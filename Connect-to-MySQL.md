@@ -117,7 +117,7 @@ public class Data extends AsyncTask<String,Void,String> {
     protected String doInBackground(String... params) {
         String type = params[0];
 
-        String login_url = "http://192.168.123.37/login.php";
+        String login_url = "http://192.168.123.37/login.php"; //use command prompt type `ipconfig` to check the IPV4 address
         if(type.equals("login")){
             try {
                 String user_name = params[1];
