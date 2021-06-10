@@ -15,7 +15,7 @@ dependencies {
     implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
 }
 ```
-2. Demo
+2. Demo - PieChart
 ```xml
    <com.github.mikephil.charting.charts.PieChart
         android:id="@+id/piechart"
