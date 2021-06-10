@@ -1,11 +1,11 @@
 ### Home
 
-* [Create a helper class called SQLHelper.java](#SQLHelper.java)
-* [Implement the SQLHelper.java](#MainActivity.java)
+* [Create a helper class called SQLHelper.java](#SQLHelper)
+* [Implement the SQLHelper.java](#MainActivity)
 * [Check the database with SQLiteStudio](#SQLiteStudio)
 
 [home](#Home)
-## SQLHelper.java
+## SQLHelper
 ```java
 public class SQLiteHelper extends SQLiteOpenHelper {
 
@@ -104,7 +104,7 @@ public class SQLiteHelper extends SQLiteOpenHelper {
 ```
 
 [home](#Home)
-## MainActivity.java
+## MainActivity
 ```java
 public class MainActivity extends AppCompatActivity {
     
