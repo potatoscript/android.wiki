@@ -2,6 +2,7 @@
 | No | Title    | Remark  |
 | ---|:-------------| -----|
 |[Call a Method in MainActivity from another class](https://github.com/potatoscript/android/wiki/Call-Method-with-instance)| Use instance to get value from other class |
+|[Chart](https://github.com/potatoscript/android/wiki/Chart) | 'https://github.com/PhilJay/MPAndroidChart' |
 |[Color Picker](https://github.com/potatoscript/android/wiki/Color-Picker) | Select Color from color palette onTouch |
 |[Connect to MySQL](https://github.com/potatoscript/android/wiki/Connect-to-MySQL)| Login with PHP MySQL |
 |[Connect to SQLite](https://github.com/potatoscript/android/wiki/Connect-to-SQLite)| inside the device local database |
