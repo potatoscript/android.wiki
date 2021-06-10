@@ -6,4 +6,5 @@
 |[Connect to MySQL](https://github.com/potatoscript/android/wiki/Connect-to-MySQL)| Login with PHP MySQL |
 |[Connect to SQLite](https://github.com/potatoscript/android/wiki/Connect-to-SQLite)| inside the device local database |
 |[Page Changing](https://github.com/potatoscript/android/wiki/Page-Changing)| Open new page from the other page |
+|[Show Keyboard for old handphone](https://github.com/potatoscript/android/wiki/Show-Keyboard-in-old-handphone)| old handphone problem |
 |[QR Scanner](https://github.com/potatoscript/android/wiki/QR-Scanner)| Scan barcode and QR code |
