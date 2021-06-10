@@ -1,4 +1,11 @@
-1. Create a helper class called SQLHelper.java
+### Home
+
+* [Create a helper class called SQLHelper.java](#SQLHelper.java)
+* [Implement the SQLHelper.java](#MainActivity.java)
+* [Check the database with SQLiteStudio](#SQLiteStudio)
+
+[home](#Home)
+## SQLHelper.java
 ```java
 public class SQLiteHelper extends SQLiteOpenHelper {
 
@@ -96,7 +103,8 @@ public class SQLiteHelper extends SQLiteOpenHelper {
 }
 ```
 
-2. Implement the SQLiteHelper in MainActivity
+[home](#Home)
+## MainActivity.java
 ```java
 public class MainActivity extends AppCompatActivity {
     
@@ -131,3 +139,16 @@ public class MainActivity extends AppCompatActivity {
 
 }
 ```
+
+[home](#Home)
+## SQLiteStudio
+1. Download SQLiteStudio
+2. Copy the database from the device to the SQLiteStudio
+   - View -> Tool Windows -> Device File Explorer -> data -> data -> 
+     com.potato.myprojectname -> databases -> mydb.db
+   - copy the `mydb.db` to the SQLiteStudio
+    
+
+
+
+
