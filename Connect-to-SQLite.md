@@ -96,7 +96,7 @@ public class SQLiteHelper extends SQLiteOpenHelper {
 }
 ```
 
-2. 
+2. Implement the SQLiteHelper in MainActivity
 ```java
 public class MainActivity extends AppCompatActivity {
     
