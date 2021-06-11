@@ -1,6 +1,6 @@
-# Android Java Tutorial List:
-| No | Title    | Remark  |
-| ---|:-------------| -----|
+# Android Java Cheat Sheet:
+|  |  | 
+| ---|:-------------| 
 |[Auto Detect Updated Version of App](https://github.com/potatoscript/android/wiki/Update-App) | |
 |[Call a Method in MainActivity from another class](https://github.com/potatoscript/android/wiki/Call-Method-with-instance)| Use instance to get value from other class |
 |[Chart](https://github.com/potatoscript/android/wiki/Chart) | 'https://github.com/PhilJay/MPAndroidChart' |
