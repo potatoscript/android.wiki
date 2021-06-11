@@ -50,7 +50,40 @@ public boolean onCreateOptionsMenu(Menu menu) {
     }
 
 ```
+- example 2 
+```java
+public boolean onCreateOptionsMenu(Menu menu) {
+        MenuInflater inflater = getMenuInflater();
+        inflater.inflate(R.menu.menu_main, menu);
 
+        MenuItem menuItem = menu.findItem(R.id.action_add);
+        SearchView searchView = (SearchView) menuItem.getActionView();
+        searchView.setQueryHint(this.getTitle());
+        searchView.setIconifiedByDefault(false);
+        searchView.requestFocus();
+
+        searchView.setQuery(this.getTitle().toString(),false);
+
+        searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
+            @Override
+            public boolean onQueryTextSubmit(String query) {
+                sqLiteHelper = new SQLiteHelper(MainActivity.this);
+                sqLiteHelper.insertData(query);
+                Toast.makeText(getApplicationContext(), "Added Successfully", Toast.LENGTH_SHORT).show();
+
+                return false;
+            }
+            @Override
+            public boolean onQueryTextChange(String newText) {
+
+                return false;
+            }
+        });
+
+        return super.onCreateOptionsMenu(menu);
+    }
+
+```
 
 
 
