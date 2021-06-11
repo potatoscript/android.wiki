@@ -7,6 +7,17 @@
         android:icon="@android:drawable/ic_menu_search"
         app:actionViewClass="androidx.appcompat.widget.SearchView" />
 ```
+- if you want to use your own icon on the search button -> use `collapseActionView` at the icon
+```xml
+   <item
+        android:id="@+id/action_search"
+        android:title="Search"
+        app:showAsAction="always"
+        android:icon="@android:drawable/ic_menu_search|withText|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+``` 
+
+
 2. search item text change listener
 ```java
 public boolean onCreateOptionsMenu(Menu menu) {
