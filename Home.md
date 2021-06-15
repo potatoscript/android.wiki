@@ -2,6 +2,7 @@
 |  |  | 
 | ---|:-------------| 
 |[Auto Detect Updated Version of App](https://github.com/potatoscript/android/wiki/Update-App) | |
+|[Button](https://github.com/potatoscript/android/wiki/Button) |onClick |
 |[Camera](https://github.com/potatoscript/android/wiki/Camera) | take photo |
 |[Call a Method in MainActivity from another class](https://github.com/potatoscript/android/wiki/Call-Method-with-instance)| Use instance to get value from other class |
 |[Chart](https://github.com/potatoscript/android/wiki/Chart) | 'https://github.com/PhilJay/MPAndroidChart' |
