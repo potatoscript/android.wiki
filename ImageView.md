@@ -2,6 +2,7 @@
 |||
 |---|---|
 | ■ [Get Image from Internet](#Get-Internet-image)|'https://github.com/bumptech/glide'|
+| ■ [Get Image from drawable](#Get-drawable-image)|'setImageResource'|
 
 [home](#home)
 ### Get-Internet-image
@@ -54,7 +55,11 @@ Other Approach but not working for me <br>
 Note: setImgeUri only work for local Uri not URL to an image on the network
 
 
-
+[home](#home)
+### Get-drawable-image
+```java
+   imageView.setImageResource(R.drawable.dice0);
+```
 
  
 
