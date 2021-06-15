@@ -8,7 +8,8 @@
 |[Color Picker](https://github.com/potatoscript/android/wiki/Color-Picker) | Select Color from color palette onTouch |
 |[Connect to MySQL](https://github.com/potatoscript/android/wiki/Connect-to-MySQL)| Login with PHP MySQL |
 |[Connect to SQLite](https://github.com/potatoscript/android/wiki/Connect-to-SQLite)| inside the device local database |
-|[EditText set focus to false](https://github.com/potatoscript/android/wiki/EditText-No-Focus)| Stop EditText from gaining focus at startup |
+|[EditText set focus to false](https://github.com/potatoscript/android/wiki/EditText-No-Focus)| Stop EditText from gaining focus at startup|
+|[ImageView](https://github.com/potatoscript/android/wiki/ImageView)| Get Image from server or internet URL |
 |[Page Changing](https://github.com/potatoscript/android/wiki/Page-Changing)| Open new page from the other page |
 |[Show Keyboard for old handphone](https://github.com/potatoscript/android/wiki/Show-Keyboard-in-old-handphone)| old handphone problem |
 |[Toolbar menu](https://github.com/potatoscript/android/wiki/Toolbar)| Create toolbar menu |
