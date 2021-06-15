@@ -3,6 +3,7 @@
 |---|---|
 | ■ [Get Image from Internet](#Get-Internet-image)|'https://github.com/bumptech/glide'|
 | ■ [Get Image from drawable](#Get-drawable-image)|'setImageResource'|
+| ■ [gif image in ImageView from drawable](#gif-image)|Adding gif image in an imageView from Resource|
 
 [home](#home)
 ### Get-Internet-image
@@ -23,6 +24,7 @@
 ```
 2. Load the image into our imageView
 ```java
+   ImageView imageView;
    imageView = findViewById(R.id.imageView);
    Glide.with(this).load("http://your-ipv4-address/game/dice.gif").into(imageView);
 ```
@@ -61,7 +63,38 @@ Note: setImgeUri only work for local Uri not URL to an image on the network
    imageView.setImageResource(R.drawable.dice0);
 ```
 
- 
+[home](#home)
+### gif-image
+1. add the library
+```xml
+   implementation 'pl.droidsonroids.gif:android-gif-drawable:1.2.17'
+```
+2. in the layout change the imageView to `pl.droidsonroids.gif.GifImageView`
+```xml
+<pl.droidsonroids.gif.GifImageView
+        android:id="@+id/imageView"
+        android:layout_width="0dp"
+        android:layout_height="150dp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/scanner_view"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+```
+3. add the gif file (dice.gif) to your imageView 
+```java
+   ImageView imageView;
+   imageView = findViewById(R.id.imageView);
+   imageView.setImageResource(R.drawable.dice);
+```
+
+
+
+
+
+
+
+
 
 
 
