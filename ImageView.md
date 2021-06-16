@@ -19,7 +19,8 @@ With it you can then access the resource from the R class.
   int id = getResources().getIdentifier("dice"+d,"drawable",getPackageName());
   imageView.setImageResource(id);
 ```
-
+- you also can specify the image directory by <br> 
+`int id = getResources().getIdentifier('com.my.app:drawable/myImage','drawable',getPackageName())`
 
 [home](#home)
 ### Get-Internet-image
