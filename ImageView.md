@@ -1,9 +1,24 @@
 ### home
 |||
 |---|---|
+| ■ [Access resource with dynamic name](#Get-Internet-image)|'https://github.com/bumptech/Dynamic-Name'|
 | ■ [Get Image from Internet](#Get-Internet-image)|'https://github.com/bumptech/glide'|
 | ■ [Get Image from drawable](#Get-drawable-image)|'setImageResource'|
 | ■ [gif image in ImageView from drawable](#gif-image)|Adding gif image in an imageView from Resource|
+
+
+[home](#home)
+### Dynamic-Name
+`int id = getResources().getIdentifier(imageName, type, package);
+This will get you the ID of the resource you are looking for. With it you can then access the resource from the R class.`
+```java
+   final int dice1 = new Random().nextInt(7-1)+1;
+   final int dice2 = new Random().nextInt(7-1)+1;
+   String d = String.valueOf(dice1)+String.valueOf(dice2);
+  int id = getResources().getIdentifier("dice"+d,"drawable",getPackageName());
+  imageView.setImageResource(id);
+```
+
 
 [home](#home)
 ### Get-Internet-image
