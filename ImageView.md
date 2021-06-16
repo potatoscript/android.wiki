@@ -1,7 +1,7 @@
 ### home
 |||
 |---|---|
-| ■ [Access resource with dynamic name](#Get-Internet-image)|'https://github.com/bumptech/Dynamic-Name'|
+| ■ [Access resource with dynamic name](#Dynamic-Name)||
 | ■ [Get Image from Internet](#Get-Internet-image)|'https://github.com/bumptech/glide'|
 | ■ [Get Image from drawable](#Get-drawable-image)|'setImageResource'|
 | ■ [gif image in ImageView from drawable](#gif-image)|Adding gif image in an imageView from Resource|
