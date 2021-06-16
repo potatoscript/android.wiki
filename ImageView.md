@@ -9,8 +9,9 @@
 
 [home](#home)
 ### Dynamic-Name
-`int id = getResources().getIdentifier(imageName, type, package);
-This will get you the ID of the resource you are looking for. With it you can then access the resource from the R class.`
+`int id = getResources().getIdentifier(imageName, type, package);'<br>
+This will get you the ID of the resource you are looking for. <br>
+With it you can then access the resource from the R class.
 ```java
    final int dice1 = new Random().nextInt(7-1)+1;
    final int dice2 = new Random().nextInt(7-1)+1;
