@@ -9,7 +9,7 @@
 
 [home](#home)
 ### Dynamic-Name
-`int id = getResources().getIdentifier(imageName, type, package);'<br>
+`int id = getResources().getIdentifier(imageName, type, package);`<br>
 This will get you the ID of the resource you are looking for. <br>
 With it you can then access the resource from the R class.
 ```java
