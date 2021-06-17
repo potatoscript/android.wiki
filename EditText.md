@@ -1,3 +1,19 @@
+### home
+|||
+|---|---|
+| ■ [If conditional](#If-conditional)||
+| ■ [Set Focus to false](#Set-Focus)||
+
+
+[home](#home)
+### If-conditional
+```java
+if(param2.getText().toString().equals("3")){
+}
+```
+
+[home](#home)
+### Set-Focus
 1. Set `focusableInTouchMode=true` in parent layout to let the main layout get focus by default
 ```xml
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
