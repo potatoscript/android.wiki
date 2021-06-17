@@ -2,7 +2,7 @@
 |||
 |---|---|
 | ■ [If conditional](#If-conditional)||
-| ■ [Set Focus to false](#Set-Focus)||
+| ■ [Set Focus to false](#Set-Focus)|Stop EditText from gaining focus at startup|
 
 
 [home](#home)
