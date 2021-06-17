@@ -18,4 +18,5 @@
 |[Sound](https://github.com/potatoscript/android/wiki/Sound)| Adding Music/Sound |
 |[Toolbar menu](https://github.com/potatoscript/android/wiki/Toolbar)| Create toolbar menu |
 |[Toolbar search item](https://github.com/potatoscript/android/wiki/Toolbar-Search-Item)|  |
+|[QR Code Making](https://github.com/potatoscript/android/wiki/QR-Code-Making)| Create your own QR code |
 |[QR Scanner](https://github.com/potatoscript/android/wiki/QR-Scanner)| Scan barcode and QR code |
