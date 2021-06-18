@@ -4,7 +4,7 @@
 |---|---|
 | ■ [Create board of ImageView](#ImageView-Board)||
 | ■ [ImageView OnSwipeListener](#ImageView-OnSwipeListener)||
-
+| ■ [Interchange ImageView](#Interchange-ImageView)||
 
 [home](#home)
 ### ImageView-Board
@@ -191,6 +191,32 @@ public void createBoard(){
      }
 ```
 
+[home](#home)
+### Interchange-ImageView
+```java
+    int widthOfBlock, noOfBlocks = 8, widthOfScreen;
+
+    int diceToBeDrag,diceToBeReplace,noDice;
+```
+```java
+     void onSwipeLeft() {
+           super.onSwipeLeft();
+           diceToBeDrag = imageView.getId();
+           diceToBeReplace = diceToBeDrag-1;
+           diceInterChange();
+     }
+```
+```java
+    private void diceInterChange(){
+        int background = (int) dice.get(diceToBeReplace).getTag();
+        int background2 = (int) dice.get(diceToBeDrag).getTag();
+        dice.get(diceToBeDrag).setImageResource(background);
+        dice.get(diceToBeReplace).setImageResource(background2);
+        dice.get(diceToBeDrag).setTag(background);
+        dice.get(diceToBeReplace).setTag(background2);
+    }
+
+```
 
 
 
