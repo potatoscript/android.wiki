@@ -13,6 +13,7 @@
 |[EditText](https://github.com/potatoscript/android/wiki/EditText)| |
 |[GridLayout](https://github.com/potatoscript/android/wiki/GridLayout)| |
 |[ImageView](https://github.com/potatoscript/android/wiki/ImageView)| Get Image from server or internet URL |
+|[List](https://github.com/potatoscript/android/wiki/List)|  |
 |[Page Changing](https://github.com/potatoscript/android/wiki/Page-Changing)| Open new page from the other page |
 |Random number| `final int dice1 = new Random().nextInt(6)+1;//[0,5] + 1 => [1,6]` to get the range [1,6] |
 |[Show Keyboard for old handphone](https://github.com/potatoscript/android/wiki/Show-Keyboard-in-old-handphone)| old handphone problem |
