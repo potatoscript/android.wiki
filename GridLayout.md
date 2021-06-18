@@ -195,8 +195,16 @@ public void createBoard(){
 ### Interchange-ImageView
 ```java
     int widthOfBlock, noOfBlocks = 8, widthOfScreen;
-
     int diceToBeDrag,diceToBeReplace,noDice;
+```
+- add setTag `image.setTag(dices[randomCandy])`
+```java
+    public void createBoard(){
+       //.........
+        image.setImageResource(dices[randomCandy]);
+        image.setTag(dices[randomCandy]);
+       //..........
+    }
 ```
 ```java
      void onSwipeLeft() {
