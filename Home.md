@@ -10,6 +10,7 @@
 |[Connect to MySQL](https://github.com/potatoscript/android/wiki/Connect-to-MySQL)| Login with PHP MySQL |
 |[Connect to SQLite](https://github.com/potatoscript/android/wiki/Connect-to-SQLite)| inside the device local database |
 |[Delay Handler](https://github.com/potatoscript/android/wiki/Delay)| postDelayed  |
+|[Drag and Drop](https://github.com/potatoscript/android/wiki/Drag-n-Drop)| |
 |[EditText](https://github.com/potatoscript/android/wiki/EditText)| |
 |[GridLayout](https://github.com/potatoscript/android/wiki/GridLayout)| |
 |[ImageView](https://github.com/potatoscript/android/wiki/ImageView)| Get Image from server or internet URL |
