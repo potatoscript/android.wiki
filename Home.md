@@ -12,6 +12,7 @@
 |[Delay Handler](https://github.com/potatoscript/android/wiki/Delay)| postDelayed  |
 |[Drag and Drop](https://github.com/potatoscript/android/wiki/Drag-n-Drop)| |
 |[EditText](https://github.com/potatoscript/android/wiki/EditText)| |
+|[Gestures](https://github.com/potatoscript/android/wiki/Gestures)| |
 |[GridLayout](https://github.com/potatoscript/android/wiki/GridLayout)| |
 |[ImageView](https://github.com/potatoscript/android/wiki/ImageView)| Get Image from server or internet URL |
 |[List](https://github.com/potatoscript/android/wiki/List)|  |
