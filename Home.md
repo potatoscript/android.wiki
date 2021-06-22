@@ -10,7 +10,8 @@
 |[Connect to MySQL](https://github.com/potatoscript/android/wiki/Connect-to-MySQL)| Login with PHP MySQL |
 |[Connect to SQLite](https://github.com/potatoscript/android/wiki/Connect-to-SQLite)| inside the device local database |
 |[Delay Handler](https://github.com/potatoscript/android/wiki/Delay)| postDelayed  |
-|[Drag and Drop](https://github.com/potatoscript/android/wiki/Drag-n-Drop)| |
+|[Drag and Drop butterknife](https://github.com/potatoscript/android/wiki/Drag-n-Drop)|using library butterknife |
+|[Drag and Drop and Swipe](https://github.com/potatoscript/android/wiki/Drag-n-Drop-Swipe)|Drag and Drop and Swipe item properties |
 |[EditText](https://github.com/potatoscript/android/wiki/EditText)| |
 |[Gestures](https://github.com/potatoscript/android/wiki/Gestures)| |
 |[GridLayout](https://github.com/potatoscript/android/wiki/GridLayout)| |
