@@ -4,6 +4,7 @@
 | ■ [Access resource with dynamic name](#Dynamic-Name)||
 | ■ [Get Image from Internet](#Get-Internet-image)|'https://github.com/bumptech/glide'|
 | ■ [Get Image from drawable](#Get-drawable-image)|'setImageResource'|
+| ■ [Get Image Resource](#Get-Image-Resource)|How to get Image Resource|
 | ■ [gif image in ImageView from drawable](#gif-image)|Adding gif image in an imageView from Resource|
 
 
@@ -78,6 +79,20 @@ Note: setImgeUri only work for local Uri not URL to an image on the network
 ### Get-drawable-image
 ```java
    imageView.setImageResource(R.drawable.dice0);
+```
+
+[home](#home)
+### Get-Image-Resource
+```java
+imageButton.setImageResource(R.drawable.your_resource);
+imageButton.setTag(R.drawable.your_resource);
+
+Integer resource = (Integer) imageButton.getTag();
+
+if(resource == R.drawable.your_resource){
+    // do something
+}else {
+}
 ```
 
 [home](#home)
