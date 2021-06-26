@@ -22,6 +22,7 @@
 |[RecyclerView](https://github.com/potatoscript/android/wiki/RecyclerView)| |
 |[Show Keyboard for old handphone](https://github.com/potatoscript/android/wiki/Show-Keyboard-in-old-handphone)| old handphone problem |
 |[Sound](https://github.com/potatoscript/android/wiki/Sound)| Adding Music/Sound |
+|[String](https://github.com/potatoscript/android/wiki/String)| Split |
 |[Toolbar menu](https://github.com/potatoscript/android/wiki/Toolbar)| Create toolbar menu |
 |[Toolbar search item](https://github.com/potatoscript/android/wiki/Toolbar-Search-Item)|  |
 |[QR Code Making](https://github.com/potatoscript/android/wiki/QR-Code-Making)| Create your own QR code |
