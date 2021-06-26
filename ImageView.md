@@ -7,6 +7,11 @@
 | ■ [Get Image Resource](#Get-Image-Resource)|How to get Image Resource|
 | ■ [gif image in ImageView from drawable](#gif-image)|Adding gif image in an imageView from Resource|
 
+- set Background
+```java
+Bitmap bitmap = BitmapFactory.decodeResource(context.getResources(), R.drawable.image1);
+LinearLayout.setBackgroundDrawable(new BitmapDrawable(bitmap));
+```
 
 [home](#home)
 ### Dynamic-Name
