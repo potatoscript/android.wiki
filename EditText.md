@@ -26,6 +26,16 @@ if(param2.getText().toString().equals("3")){
     android:focusableInTouchMode="true"
     tools:context="com.potato.mysqlproject.MainActivity">
 ```
+- if the above not working do the following
+```java
+InputMethodManager imm = (InputMethodManager)getSystemService(Context.INPUT_METHOD_SERVICE);
+imm.hideSoftInputFromWindow(editTextField.getWindowToken(), 0);
+```
+or<br>
+- set activity property in manifest file as below in the application tag
+```java
+android:windowSoftInputMode="stateHidden"
+```
 
 [home](#home)
 ### Thousand-Separator
