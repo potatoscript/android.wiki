@@ -5,6 +5,7 @@ Runnable repeatChecker = new Runnable() {
             try{
                 checkRowForThree();
             }finally {
+                final Handler handler = new Handler();
                 handler.postDelayed(repeatChecker,interval);
             }
         }
