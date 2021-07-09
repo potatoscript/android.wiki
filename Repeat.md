@@ -15,3 +15,9 @@ Runnable repeatChecker = new Runnable() {
         repeatChecker.run();
     }
 ```
+- To stop the runnable
+```java
+handler.removeCallbacks(counterRun);
+```
+
+
