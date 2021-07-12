@@ -18,6 +18,7 @@
 |[ImageView](https://github.com/potatoscript/android/wiki/ImageView)| Get Image from server or internet URL |
 |[List](https://github.com/potatoscript/android/wiki/List)|  |
 |[Page Changing](https://github.com/potatoscript/android/wiki/Page-Changing)| Open new page from the other page |
+|[Public to Play Store Console](https://github.com/potatoscript/android/wiki/Public-to-Play-Store)|  |
 |Random number| `final int dice1 = new Random().nextInt(6)+1;//[0,5] + 1 => [1,6]` to get the range [1,6] |
 |[RecyclerView](https://github.com/potatoscript/android/wiki/RecyclerView)| |
 |[Repeat method](https://github.com/potatoscript/android/wiki/Repeat)|`Runnable` |
