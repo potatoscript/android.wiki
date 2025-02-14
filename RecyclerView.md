@@ -1,11 +1,12 @@
-# 🥔 **Editing RecyclerView in Android – Potato Style** 🥔
+# 🥔 **Editing RecyclerView in Android – Potato Style** 
 
 Welcome to this spud-tacular tutorial! Today, we’ll bake the perfect RecyclerView setup where users can edit items like they're peeling potatoes—smooth and easy! Let’s dig into the recipe.
----
+
 RecyclerView is the ViewGroup that contains the views corresponding to your data.<br>
 It's a view itself, so you add RecyclerView into your layout the way you would ad any other UI element.<br>
 After the view holder is crated, the RecyclerView binds it to its data.<br>
 You define the view holder by extending RecyclerView.
+
 ---
 
 ## **🥔 Ingredients (Prerequisites)**
@@ -197,4 +198,4 @@ You’ve successfully built an editable RecyclerView! Now your users can peel, c
 
 🥳 **Happy Coding!** 🥔  
 Feel free to fork [[PotatoScript’s GitHub](https://github.com/potatoscript)](https://github.com/potatoscript) for more ideas and inspiration!
-``` 
+
