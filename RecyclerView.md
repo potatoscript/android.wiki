@@ -197,5 +197,5 @@ Run the app and try editing the potato names! You’ll see:
 You’ve successfully built an editable RecyclerView! Now your users can peel, chop, and customize their potatoes in the app.
 
 🥳 **Happy Coding!** 🥔  
-Feel free to fork [[PotatoScript’s GitHub](https://github.com/potatoscript)](https://github.com/potatoscript) for more ideas and inspiration!
+Feel free to fork [PotatoScript’s GitHub](https://github.com/potatoscript) for more ideas and inspiration!
 
