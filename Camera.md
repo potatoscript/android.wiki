@@ -1,4 +1,4 @@
-# 📸 Professional Android Camera Integration Tutorial in Java
+# 📸 Professional Android Camera Integration Tutorial
 
 In this tutorial, we will create an Android application that captures an image using the device's camera and displays it in an `ImageView`.
 
